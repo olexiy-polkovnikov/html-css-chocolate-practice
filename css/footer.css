@@ -16,6 +16,8 @@
 
 .footer-bottom {
   padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
 
 }
 
@@ -75,4 +77,24 @@
 .footer-menu-link:hover,
 .footer-menu-link:focus {
   color: #fd9222;
+}
+
+.footer-form {
+  display: flex;
+  gap: 8px;
+}
+
+.footer-form-input {
+
+  padding: 13px 24px;
+  width: 314px;
+  height: 46px;
+
+  border: 1.50px solid rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+
+  background: transparent;
+  outline: transparent;
+  color: #fff;
+
 }
