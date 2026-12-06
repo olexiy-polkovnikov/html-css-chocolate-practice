@@ -8,6 +8,11 @@ body {
   background-color: #fafafa;
 }
 
+/* Helper class */
+.hide {
+  display: none !important;
+}
+
 h1,
 h2,
 h3,
@@ -40,6 +45,8 @@ address {
 
 img {
   display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .sr-only {
@@ -57,18 +64,40 @@ img {
 
 /* Base styles */
 .section {
-  padding: 60px 0;
+  padding: 40px 0;
+}
+
+@media only screen and (min-width: 768px) {
+  .section {
+    padding: 50px 0;
+  }
+}
+
+@media only screen and (min-width: 1168px) {
+  .section {
+    padding: 60px 0;
+  }
 }
 
 .section-title {
-  max-width: 412px;
-  margin: 0 auto 50px;
+  max-width: 284px;
   font-weight: 600;
-  font-size: 24px;
-  line-height: 1.17;
+  margin: 0 auto 32px;
+  font-size: 20px;
+  line-height: 1.2;
   letter-spacing: -0.03em;
   text-align: center;
   text-transform: uppercase;
+}
+
+@media only screen and (min-width: 768px) {
+
+  .section-title {
+    margin: 0 auto 50px;
+    font-size: 24px;
+    max-width: 412px;
+    line-height: 1.17;
+  }
 }
 
 .accent {
@@ -76,26 +105,51 @@ img {
 }
 
 .container {
-  max-width: 1168px;
-  padding: 0 16px;
+  min-width: 320px;
+  max-width: 375px;
   margin: 0 auto;
+  padding: 0 20px;
 
-  /* outline: 2px solid #b630a4;
-  outline-offset: -2px; */
 
+  outline: 2px solid #b630a4;
+  outline-offset: -2px;
 }
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+    padding: 0 32px;
+  }
+}
+
+@media screen and (min-width: 1168px) {
+  .container {
+    max-width: 1168px;
+    padding: 0 16px;
+  }
+}
+
 
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
 
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.11;
+  line-height: 1.29;
   letter-spacing: -0.03em;
   text-transform: uppercase;
 }
+
+@media only screen and (min-width: 1168px) {
+  .logo {
+    font-size: 14px;
+    line-height: 1.11;
+    gap: 4px;
+  }
+}
+
 
 .socials {
   display: flex;
@@ -155,16 +209,36 @@ img {
 
 /* Button */
 .btn {
-  background-color: transparent;
-  border: none;
+  padding: 12px 26px;
   font-weight: 600;
+
+  background-color: transparent;
   border: 1px solid transparent;
   border-radius: 100px;
-  padding: 14px 40px;
 
   transition: 300ms ease-out;
   transition-property: background-color, color, border-color;
 }
+
+@media only screen and (min-width: 768px) {
+  .btn {
+    padding: 14px 40px;
+  }
+}
+
+.modal-form .btn,
+.footer-form .btn {
+  padding: 12px 28px;
+}
+
+@media only screen and (min-width: 768px) {
+
+  .modal-form .btn,
+  .footer-form .btn {
+    padding: 14px 40px;
+  }
+}
+
 
 .hero-button-buy {
   color: #fff;

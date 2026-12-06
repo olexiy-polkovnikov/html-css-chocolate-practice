@@ -1,30 +1,59 @@
-.made {}
-
-.made-title {}
-
 .made-wrapper {
   display: flex;
+  flex-direction: column;
+  align-items: center;
   gap: 20px;
 }
+
+@media only screen and (min-width: 1168px) {
+  .made-wrapper {
+    flex-direction: row;
+  }
+}
+
 
 .made-left-side {
   border-radius: 16px;
   overflow: hidden;
+  margin: 0 auto;
+  max-width: 600px;
 }
 
-.made-ill {}
+.made-ill {
+  height: 400px;
+  object-fit: cover;
+  /* object-position: 30px 40px; виокристовується для вибору саме потрібної частини картинки*/
+}
+
 
 .made-right-side {
   border-radius: 15px;
   padding: 32px;
-  width: 516px;
+  max-width: 600px;
   background-color: #fff;
+  margin: 0 auto;
+}
+
+@media only screen and (min-width: 1168px) {
+  .made-right-side {
+    max-width: 516px;
+  }
 }
 
 .made-caption {
   font-weight: 600;
   font-size: 18px;
-  line-height: 1.33333;
+  line-height: 1.33;
+  margin-bottom: 20px;
+  width: 271px;
+
+}
+
+@media only screen and (min-width: 768px) {
+  .made-caption {
+    margin-bottom: 28px;
+    width: 350px;
+  }
 }
 
 .made-list {}
@@ -35,8 +64,16 @@
 }
 
 .made-item:not(:last-child) {
-  margin-bottom: 24px;
+  margin-bottom: 18px;
 }
+
+@media only screen and (min-width: 1168px) {
+  .made-item:not(:last-child) {
+    margin-bottom: 24px;
+  }
+}
+
+
 
 .made-item::before {
   content: "";
