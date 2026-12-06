@@ -1,24 +1,55 @@
 .ingridients {
-  padding-top: 120px;
-  ;
+  padding-top: 80px;
+}
+
+@media only screen and (min-width: 768px) {
+  .ingridients {
+    padding-top: 100px;
+  }
+}
+
+@media only screen and (min-width: 1168px) {
+  .ingridients {
+    padding-top: 120px;
+  }
 }
 
 .ingridients-title {}
 
 .ingridients-list {
   display: flex;
+  flex-direction: column;
   flex-wrap: wrap;
   gap: 32px;
 }
 
-.ingridients-item {
-  width: calc((100% - 32px * 3)/4);
+@media only screen and (min-width: 768px) {
+  .ingridients-list {
+    flex-direction: row;
+  }
+}
 
+.ingridients-item {
   border-radius: 15px;
-  padding: 28px 24px;
+  padding: 32px 28px 28px;
 
   position: relative;
 }
+
+@media only screen and (min-width: 768px) {
+  .ingridients-item {
+    width: calc((100% - 32px)/2);
+  }
+}
+
+@media only screen and (min-width: 1168px) {
+  .ingridients-item {
+    padding: 28px 24px;
+    width: calc((100% - 32px * 3)/4);
+  }
+}
+
+
 
 .ingridients-item:nth-child(2n) {
   border: 1px solid #fd9222;
@@ -33,6 +64,16 @@
 .ingridients-item:nth-child(4n-1) {
   background-color: #1e1823;
   color: #fff;
+}
+
+.ingridients-item:nth-child(n+5) {
+  display: none;
+}
+
+@media only screen and (min-width: 768px) {
+  .ingridients-item:nth-child(n+5) {
+    display: list-item;
+  }
 }
 
 .ingridients-btn {
@@ -66,5 +107,14 @@
 }
 
 .ingridients-ill {
-  margin-bottom: 36px;
+  margin: 0 auto 16px;
+
+}
+
+@media only screen and (min-width: 1168px) {
+  .ingridients-ill {
+    margin-bottom: 36px;
+    width: 212px;
+    height: 160px;
+  }
 }

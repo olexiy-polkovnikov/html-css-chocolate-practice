@@ -7,28 +7,73 @@
   padding-bottom: 48px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   display: flex;
+  opacity: 1;
+
 }
 
-.footer-socials-block {
-  margin-left: auto;
-  margin-right: 90px;
+@media only screen and (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    gap: 32px;
+    opacity: 0.68;
+  }
+}
+
+
+@media only screen and (min-width: 768px) {
+  .footer-socials-block {
+    margin-left: 52px;
+    margin-right: 40px;
+  }
+}
+
+@media only screen and (min-width: 1168px) {
+  .footer-socials-block {
+    margin-left: auto;
+    margin-right: 90px;
+  }
 }
 
 .footer-bottom {
-  padding-top: 24px;
+  padding-top: 32px;
   display: flex;
-  justify-content: space-between;
-
+  flex-direction: column;
+  gap: 32px;
 }
+
+@media only screen and (min-width: 768px) {
+  .footer-bottom {
+    padding-top: 24px;
+    flex-direction: row-reverse;
+  }
+}
+
+@media only screen and (min-width: 1168px) {
+  .footer-bottom {
+    justify-content: space-between;
+    flex-direction: row;
+  }
+}
+
+
 
 .footer-slogan {
   max-width: 300px;
   font-weight: 500;
-  font-size: 28px;
-  line-height: 1.21;
+  font-size: 20px;
+  line-height: 1.2;
   letter-spacing: -0.03em;
   color: #fff;
 }
+
+@media only screen and (min-width: 768px) {
+  .footer-slogan {
+    font-size: 28px;
+    line-height: 1.21;
+  }
+}
+
+
 
 .footer-caption {
   margin-bottom: 14px;
@@ -59,19 +104,52 @@
 
 .footer-menu {
   display: flex;
-  align-items: center;
-  gap: 24px;
+  flex-direction: column;
+  gap: 18px;
+  font-weight: 500;
 }
+
+@media only screen and (min-width: 768px) {
+  .footer-menu {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 3px;
+  }
+}
+
+@media only screen and (min-width: 1168px) {
+  .footer-menu {
+    flex-direction: row;
+    gap: 24px;
+  }
+}
+
 
 .footer-menu-item {}
 
+@media only screen and (min-width: 768px) {
+  .footer-menu-item {
+    margin: 3px 0;
+    text-wrap: nowrap;
+  }
+}
+
 .footer-menu-link {
   display: block;
-  padding: 11px 0;
+
   color: #fff;
 
   transition: 300ms ease-out;
   transition-property: color;
+}
+
+
+
+@media only screen and (min-width: 768px) {
+  .footer-menu-link {
+    margin: 11px 0;
+  }
 }
 
 .footer-menu-link:hover,
@@ -81,14 +159,15 @@
 
 .footer-form {
   display: flex;
+  align-items: center;
   gap: 8px;
 }
 
 .footer-form-input {
-
-  padding: 13px 24px;
-  width: 314px;
-  height: 46px;
+  padding: 12px 24px;
+  width: 199px;
+  height: 42px;
+  margin-right: 8px;
 
   border: 1.50px solid rgba(255, 255, 255, 0.1);
   border-radius: 30px;
@@ -96,5 +175,18 @@
   background: transparent;
   outline: transparent;
   color: #fff;
+}
 
+@media only screen and (min-width: 768px) {
+  .footer-form-input {
+    padding: 13px 24px;
+    width: 208px;
+    height: 46px;
+  }
+}
+
+@media only screen and (min-width: 1168px) {
+  .footer-form-input {
+    width: 314px;
+  }
 }
